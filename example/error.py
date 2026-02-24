@@ -1,0 +1,1 @@
+print(str(int('4') + int('2')))
