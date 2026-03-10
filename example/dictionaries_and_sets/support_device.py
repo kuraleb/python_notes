@@ -34,7 +34,6 @@ for device in supported_devices:
     supported_mob_dev = get_supported_catalog(mobile_devices, device)
     # Добавьте значение в словарь result_catalog
     result_catalog.update(supported_mob_dev)
-    
     supported_home_dev = get_supported_catalog(home_devices, device)
     # Добавьте значение в словарь result_catalog
     result_catalog.update(supported_home_dev)
